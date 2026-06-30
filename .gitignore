@@ -1,0 +1,29 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Секреты и окружение (.env с боевыми токенами — НЕ коммитить)
+.env
+pass.txt
+
+# База данных: клиенты, платежи, WAL-хвосты — НЕ коммитить
+*.db
+*.db-shm
+*.db-wal
+
+# Логи
+*.log
+
+# Бэкапы БД
+backups/
+
+# Telegraph access_token и пр. секреты инструментов
+tools/legal_docs.json
+
+# Локальные настройки Claude
+.claude/
